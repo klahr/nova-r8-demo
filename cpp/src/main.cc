@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+
 #include <r6-cpp/game.h>
 using namespace r6;
 
