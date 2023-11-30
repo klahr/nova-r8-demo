@@ -3,6 +3,8 @@ using namespace r6;
 
 int main() {
 	Game game = Game();
+	game.test();
+	game.test_print("Hello World!");
 	
 	return 0;
 }
