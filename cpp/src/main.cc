@@ -5,7 +5,10 @@
 using namespace r6;
 
 int main() {
-	Game game = Game();
+	Game game;
+	game.loadResources("assets/resources.json");
+	game.setActiveScene("space");
+
 	while (game.run()) {
 	}
 

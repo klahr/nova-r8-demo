@@ -1,0 +1,35 @@
+{
+  "textures": [
+    {
+      "id": "space",
+      "filename": "assets/textures/space.png"
+    }
+  ],
+  "materials": [
+    {
+      "id": "space",
+      "textures": [
+        "space"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "space",
+      "actors": [
+        {
+          "id": "background",
+          "material": "space",
+          "size": {
+            "width": 1280.0,
+            "height": 640.0
+          },
+          "position": {
+            "x": 640.0,
+            "y": 320.0
+          }
+        }
+      ]
+    }
+  ]
+}
