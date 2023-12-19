@@ -20,17 +20,17 @@ int main() {
 		Vec2 p = earth.getPosition();
 		Vec2 s = earth.getSize();
 		if (p.x + s.x * 0.5f > ws.x) {
-			earth.setPosition(Vec2(ws.x - s.x * 0.5f, p.y));
+			earth.setPosition(ws.x - s.x * 0.5f, p.y);
 			velocity.x *= -1.0f;
 		} else if (p.x < s.x * 0.5f) {
-			earth.setPosition(Vec2(s.x * 0.5f, p.y));
+			earth.setPosition(s.x * 0.5f, p.y);
 			velocity.x *= -1.0f;
 		}
 		if (p.y + s.y * 0.5f > ws.y) {
-			earth.setPosition(Vec2(p.x, ws.y - s.y * 0.5f));
+			earth.setPosition(p.x, ws.y - s.y * 0.5f);
 			velocity.y *= -1.0f;
 		} else if (p.y < s.y * 0.5f) {
-			earth.setPosition(Vec2(p.x, s.y * 0.5f));
+			earth.setPosition(p.x, s.y * 0.5f);
 			velocity.y *= -1.0f;
 		}
 	}
