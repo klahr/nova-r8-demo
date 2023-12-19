@@ -11,7 +11,7 @@ project (r6-demo
 add_library(r6 SHARED IMPORTED)
 set_property(TARGET r6 PROPERTY IMPORTED_LOCATION /usr/local/lib/libr6.so)
 add_executable(${PROJECT_NAME}
-	src/main.cc
+	main.cc
 )
 target_link_libraries(${PROJECT_NAME}
 	r6
