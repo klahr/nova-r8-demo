@@ -11,6 +11,7 @@ sources:
   - https://git.sr.ht/~klahr/r6
   - https://git.sr.ht/~klahr/r6-cpp
   - https://git.sr.ht/~klahr/r6-go
+  - https://git.sr.ht/~klahr/r6-demo
 tasks:
   - build_r6: |
       mkdir -p r6/build
@@ -30,15 +31,15 @@ tasks:
       cd r6-go
       go build
       cd -
-  - build_demo_c: |
+  - build_demo-c: |
       cd r6-demo/c
       ./build.sh
       cd -
-  - build_demo_cpp: |
+  - build_demo-cpp: |
       cd r6-demo/cpp
       ./build.sh
       cd -
-  - build_demo_go: |
+  - build_demo-go: |
       cd r6-demo/go
       ./build.sh
       cd -
