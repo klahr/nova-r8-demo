@@ -31,14 +31,14 @@ tasks:
       go build
       cd -
   - build_demo_c: |
-    cd r6-demo/c
-    ./build.sh
-    cd -
+      cd r6-demo/c
+      ./build.sh
+      cd -
   - build_demo_cpp: |
-    cd r6-demo/cpp
-    ./build.sh
-    cd -
+      cd r6-demo/cpp
+      ./build.sh
+      cd -
   - build_demo_go: |
-    cd r6-demo/go
-    ./build.sh
-    cd -
+      cd r6-demo/go
+      ./build.sh
+      cd -
