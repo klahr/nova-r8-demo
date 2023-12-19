@@ -1,8 +1,8 @@
 #!/usr/bin/env python
 
 from r6.game import Game
-from r6.game import Vec2
-from r6.game import Actor
+from r6.vec2 import Vec2
+from r6.actor import Actor
 
 g = Game()
 g.load_resources("assets/resources.json")
@@ -23,7 +23,6 @@ while g.run():
     elif p.x < s.x * 0.5:
         earth.set_position(s.x * 0.5, p.y)
         velocity.x *= -1.0
-
     if p.y + s.y * 0.5 > ws.y:
         earth.set_position(p.x, ws.y - s.y * 0.5);
         velocity.y *= -1.0
