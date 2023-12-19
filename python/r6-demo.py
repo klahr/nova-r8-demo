@@ -27,4 +27,3 @@ while g.run():
     elif p.y < s.y * 0.5:
         earth.set_position(p.x, s.y * 0.5)
         velocity.y *= -1.0
-
