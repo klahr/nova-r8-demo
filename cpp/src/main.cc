@@ -15,7 +15,7 @@ int main() {
 	Vec2 velocity = Vec2(200.0f, 180.0f);
 
 	while (game.run()) {
-		const float dt = game.getFrameData().dt;
+		const float dt = game.getFrameDeltaTime();
 		earth.translate(velocity.x * dt, velocity.y * dt);
 		Vec2 p = earth.getPosition();
 		Vec2 s = earth.getSize();
