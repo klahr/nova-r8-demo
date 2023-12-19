@@ -1,8 +1,6 @@
 #!/usr/bin/env python
 
-from r6.game import Game
-from r6.vec2 import Vec2
-from r6.actor import Actor
+from r6 import *
 
 g = Game()
 g.load_resources("assets/resources.json")
