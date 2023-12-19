@@ -13,7 +13,7 @@ int main() {
 	Vec2_Set(&velocity, 200.0f, 180.0f);
 
 	while (Game_Run()) {
-		const float dt =  Game_GetFrameData().dt;
+		const float dt =  Game_FrameDeltaTime();
 		Actor_Translate(earth, velocity.x * dt, velocity.y * dt);
 
 		vec2_t p = Actor_GetPosition(earth);
