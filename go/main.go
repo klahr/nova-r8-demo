@@ -8,6 +8,7 @@ func main() {
 	var game r6.Game
 	game.Init()
 	defer game.Shutdown()
+
 	game.LoadResources("assets/resources.json")
 	game.SetActiveScene("space")
 
