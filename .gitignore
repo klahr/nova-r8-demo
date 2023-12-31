@@ -1,4 +1,5 @@
 bin
 build/
+build-*
 CMakeLists.txt.user
 python/venv

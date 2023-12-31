@@ -2,7 +2,7 @@
 
 # SPDX-License-Identifier: GPL-3.0-only
 
-from r6 import *
+from nova import *
 
 g = Game()
 g.load_resources("assets/resources.json")

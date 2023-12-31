@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 
-#include <r6/game.h>
+#include <nova/game.h>
 
 int main() {
 	Game_Init();

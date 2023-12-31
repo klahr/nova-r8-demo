@@ -3,11 +3,11 @@
 package main
 
 import (
-	"git.sr.ht/~klahr/r6-go"
+	"git.sr.ht/~klahr/nova-r8-go"
 )
 
 func main() {
-	var game r6.Game
+	var game nova.Game
 	game.Init()
 	defer game.Shutdown()
 
@@ -16,7 +16,7 @@ func main() {
 
 	earth := game.GetActor("earth")
 	ws := game.GetVirtualWindowSize()
-	velocity := r6.Vec2{
+	velocity := nova.Vec2{
 		X: 200.0,
 		Y: 180.0,
 	}

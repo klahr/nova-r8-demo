@@ -8,38 +8,38 @@ packages:
   - openal
   - sdl2
 sources:
-  - https://git.sr.ht/~klahr/r6
-  - https://git.sr.ht/~klahr/r6-cpp
-  - https://git.sr.ht/~klahr/r6-go
-  - https://git.sr.ht/~klahr/r6-demo
+  - https://git.sr.ht/~klahr/nova-r8
+  - https://git.sr.ht/~klahr/nova-r8-cpp
+  - https://git.sr.ht/~klahr/nova-r8-go
+  - https://git.sr.ht/~klahr/nova-r8-demo
 tasks:
-  - build_r6: |
-      mkdir -p r6/build
-      cd r6/build
+  - build_nova-r8: |
+      mkdir -p nova-r8/build
+      cd nova-r8/build
       cmake ..
       make
       sudo make install
       cd -
-  - build_r6-cpp: |
-      mkdir -p r6-cpp/build
-      cd r6-cpp/build
+  - build_nova-r8-cpp: |
+      mkdir -p nova-r8-cpp/build
+      cd nova-r8-cpp/build
       cmake ..
       make
       sudo make install
       cd -
-  - build_r6-go: |
-      cd r6-go
+  - build_nova-r8-go: |
+      cd nova-r8-go
       go build
       cd -
   - build_demo-c: |
-      cd r6-demo/c
+      cd nova-r8-demo/c
       ./build.sh
       cd -
   - build_demo-cpp: |
-      cd r6-demo/cpp
+      cd nova-r8-demo/cpp
       ./build.sh
       cd -
   - build_demo-go: |
-      cd r6-demo/go
+      cd nova-r8-demo/go
       ./build.sh
       cd -
