@@ -5,8 +5,8 @@ fn main() {
     game.load_resources("assets/resources.json");
     game.set_active_scene("space");
 
-    let earth = game.get_actor("earth");
-    let ws = game.get_virtual_window_size();
+    let earth: Actor = game.get_actor("earth").expect("earth was not found");
+    let ws: Vec2 = game.get_virtual_window_size();
     let mut velocity = Vec2 {
         x: 200.0,
         y: 180.0,
