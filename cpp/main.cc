@@ -10,27 +10,27 @@ int main() {
 	game.loadResources("assets/resources.json");
 	game.setActiveScene("space");
 
-	ActorPtr earth = game.getActor("earth");
+	Actor* earth = game.getActor("earth");
 	const Vec2 ws = game.getVirtualWindowSize();
 	Vec2 velocity = Vec2(200.0f, 180.0f);
 
 	while (game.run()) {
 		const float dt = game.getFrameDeltaTime();
-		earth.translate(velocity.x * dt, velocity.y * dt);
-		Vec2 p = earth.getPosition();
-		Vec2 s = earth.getSize();
+		earth->translate(velocity.x * dt, velocity.y * dt);
+		Vec2 p = earth->getPosition();
+		Vec2 s = earth->getSize();
 		if (p.x + s.x * 0.5f > ws.x) {
-			earth.setPosition(ws.x - s.x * 0.5f, p.y);
+			earth->setPosition(ws.x - s.x * 0.5f, p.y);
 			velocity.x *= -1.0f;
 		} else if (p.x < s.x * 0.5f) {
-			earth.setPosition(s.x * 0.5f, p.y);
+			earth->setPosition(s.x * 0.5f, p.y);
 			velocity.x *= -1.0f;
 		}
 		if (p.y + s.y * 0.5f > ws.y) {
-			earth.setPosition(p.x, ws.y - s.y * 0.5f);
+			earth->setPosition(p.x, ws.y - s.y * 0.5f);
 			velocity.y *= -1.0f;
 		} else if (p.y < s.y * 0.5f) {
-			earth.setPosition(p.x, s.y * 0.5f);
+			earth->setPosition(p.x, s.y * 0.5f);
 			velocity.y *= -1.0f;
 		}
 	}
