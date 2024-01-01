@@ -6,11 +6,13 @@ packages:
   - go
   - jansson
   - openal
+  - rust
   - sdl2
 sources:
   - https://git.sr.ht/~klahr/nova-r8
   - https://git.sr.ht/~klahr/nova-r8-cpp
   - https://git.sr.ht/~klahr/nova-r8-go
+  - https://git.sr.ht/~klahr/nova-r8-rust
   - https://git.sr.ht/~klahr/nova-r8-demo
 tasks:
   - build_nova-r8: |
@@ -31,6 +33,10 @@ tasks:
       cd nova-r8-go
       go build
       cd -
+  - build_nova-r8-rust: |
+      cd nova-r8-rust
+      cargo build
+      cd -
   - build_demo-c: |
       cd nova-r8-demo/c
       ./build.sh
@@ -41,5 +47,9 @@ tasks:
       cd -
   - build_demo-go: |
       cd nova-r8-demo/go
+      ./build.sh
+      cd -
+  - build_demo-rust: |
+      cd nova-r8-demo/rust
       ./build.sh
       cd -
