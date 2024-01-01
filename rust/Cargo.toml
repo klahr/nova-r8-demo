@@ -4,4 +4,4 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-r6 = { path = "../../r6-rust" }
+nova-r8 = { path = "../../nova-r8-rust" }
