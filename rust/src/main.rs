@@ -7,7 +7,10 @@ fn main() {
 
     let earth = game.get_actor("earth");
     let ws = game.get_virtual_window_size();
-    let mut velocity = Vec2::new(200.0, 180.0);
+    let mut velocity = Vec2 {
+        x: 200.0,
+        y: 180.0,
+    };
 
     while game.run() {
         let dt: f32 = game.get_frame_delta_time();
